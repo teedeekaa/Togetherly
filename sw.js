@@ -1,4 +1,4 @@
-const CACHE = 'togetherly-shell-v1'
+const CACHE = 'togetherly-shell-v2'
 const scope = new URL(self.registration.scope)
 const shell = new URL('./',scope).href
 self.addEventListener('install', event => {
